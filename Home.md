@@ -17,6 +17,8 @@ WhatsApp is a messaging application that lets users text, chat, call and share m
 
 ## **Task 1 : How to install WhatsApp?**
 
+![](https://github.com/github-11-ops/Assignment-1/blob/1cf93051a9eff8f0d8abc74dff056eb7ea5a0fe1/Verification.png)
+
 * Install the app from the Play Store for Android or App Store for iPhones.
 * Launch the app read the terms and conditions,
 * Now click on the "I agree" button and approve the requested permissions.
@@ -25,6 +27,7 @@ WhatsApp is a messaging application that lets users text, chat, call and share m
 * Import existing contacts into the app (optional)
 
 ## **Task 2 : How to set up your WhatsApp profile?**
+
 
 * Tap the three vertical dots in the top right of the app.
 * You will get five options out of them  tap on 'Settings'.
